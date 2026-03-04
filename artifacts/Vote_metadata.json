@@ -1,0 +1,137 @@
+{
+	"compiler": {
+		"version": "0.8.35-pre.1+commit.a99b6d8c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address[]",
+						"name": "_parties",
+						"type": "address[]"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "Vote__Invalid_Address",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "Vote__Invalid_partyID",
+				"type": "error"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "partyID",
+						"type": "uint256"
+					},
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "VotesNumber",
+						"type": "uint256"
+					}
+				],
+				"name": "Voted",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_party",
+						"type": "address"
+					}
+				],
+				"name": "get_PartyID",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_party",
+						"type": "uint256"
+					}
+				],
+				"name": "get_votesNum",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_partyID",
+						"type": "uint256"
+					}
+				],
+				"name": "vote",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"VoteContract.sol": "Vote"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"VoteContract.sol": {
+			"keccak256": "0x23f4002cd64aceb107821b08aad065e828f011fc3db1f9486c5f8d6936199b2a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://504393cc96fd3166c6710bdf8feaf65076c10c612d4d5c8e9cad6a3378a970ef",
+				"dweb:/ipfs/QmRfqeoAKaH2JhmabnUpk4pApXpZLDnH9nh66NB6coBHK5"
+			]
+		}
+	},
+	"version": 1
+}
